@@ -12,5 +12,5 @@ boardPrivate를 boolean으로 사용하려했으나 service에서 get해올 경�
 그래서 우선 integer로 생성하여 해결.  
 추후 변경해야함.
 
-- 결과
+- 결과  
 board table 생성 완료 및 MVC모델 연동 완료
