@@ -1,3 +1,4 @@
+# DB Board table 생성
 -sample 코드를 사용해 설계해놓은 Database구조에 맞춰 db를 생성하는 작업
 
 entity.board 파일을 생성 
@@ -10,4 +11,4 @@ boardPrivate를 boolean으로 사용하려했으나 service에서 get해올 경�
 그래서 우선 integer로 생성
 추후 변경해야함.
 
-board table 생성 완료 및 서비스 부분 연동 완료
+board table 생성 완료 및 MVC모델 연동 완료
