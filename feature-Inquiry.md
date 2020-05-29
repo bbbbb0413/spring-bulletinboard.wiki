@@ -7,4 +7,4 @@
 ![inquiry](https://user-images.githubusercontent.com/52156898/83256326-395def80-a1ed-11ea-9bfd-35e8cc7e51c4.PNG)
 
 - Board table 연동 후 실행 결과 모든 데이터 출력 완료
- 이미지 추가 예정
+![inquiry2](https://user-images.githubusercontent.com/52156898/83256416-5bf00880-a1ed-11ea-9449-c5781474df65.PNG)
