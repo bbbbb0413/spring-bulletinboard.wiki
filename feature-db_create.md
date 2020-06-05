@@ -11,5 +11,7 @@ Why?
 그래서 우선 integer로 생성하여 해결.  
 추후 0과 1만 선택하도록 변경해야함.(체크박스같은 형식으로 선택하도록 하면 될거같음)
 
-- 결과  
-board table 생성 완료 및 MVC모델 연동 완료
+# DB User table 생성
+- board table을 생성할 때와 같이 생성함.  
+# 결과  
+board, User table 생성 완료 및 MVC모델 연동 완료
