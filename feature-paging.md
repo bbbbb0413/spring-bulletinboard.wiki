@@ -1,0 +1,13 @@
+# Paging  
+-필요변수  
+시작페이지, 마지막페이지, 현재페이지, 한 페이지에 몇개의 게시글을 보여줄 것인가?  
+startpage , endpage, curpage, size
+-리스트 조회 방법  
+현재페이지-1*size 부터 size * curpage 까지  
+limit를 쿼리에서 사용
+nativeQuery를 사용할 때 넘겨받은 parameter를 query에 어떻게 표현해야하는지 어려움을 겪음.  
+#{}형태로 사용해보았으나 실패, 지정할 parameter앞에 : 로 해결  
+페이지마다 해당 리스트를 출력하기 위해 연산이 필요, 연산을 query에서 진행하려 시도했지만 실패(limit 범위에서 연산 불가)  
+쿼리에 parameter로 보내기전에 연산을 통해 계산해서 보냄.  
+-mapping  
+현재 페이지를 db로 보내서 query를 실행하기위해 curpage를 request로 받아오려고 했는데 처음 메인페이지를 받아온 후 다음부터 mapping이 제대로 안되는것 같음. 이유는?? 
