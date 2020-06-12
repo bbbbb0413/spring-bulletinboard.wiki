@@ -1,4 +1,4 @@
-# Paging  
+# Paging(직접구현)  
 -필요변수  
 시작페이지, 마지막페이지, 현재페이지, 한 페이지에 몇개의 게시글을 보여줄 것인가?  
 startpage , endpage, curpage, size
@@ -13,3 +13,5 @@ nativeQuery를 사용할 때 넘겨받은 parameter를 query에 어떻게 표현
 현재 페이지를 db로 보내서 query를 실행하기위해 curpage를 request로 받아오려고 했는데 처음 메인페이지를 받아온 후 다음부터 mapping이 제대로 안되는것 같음.  
 이유 : controller에서 curpage의 초기값이 있어야된다고 생각해서 0으로 초기화해주었더니 mapping이 안된거같음??  
 초기화 부분을 지우면서 해결.  
+# JPA구현  
+JPA를 사용해서 구현해보았는데 Model이 ftl파일로 넘어갈 때 hash형태로 넘어가서 기존 list방식의 출력이 되지않음. list가 아닌 Page를 사용해서 그런거 같음. 해결방법을 찾아보았지만 실패.
