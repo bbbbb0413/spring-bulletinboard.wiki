@@ -1,5 +1,5 @@
 # 1.프로젝트 개요
-# 2.Board 개발 내용
-# 3.Reply 개발 내용
+# 2.Board
+# 3.Reply
 # 4.학습내용 및 중요내용
-# 5.발생 Issue
+# 5.Issue
